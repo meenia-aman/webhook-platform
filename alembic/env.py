@@ -8,7 +8,7 @@ from sqlalchemy.ext.asyncio import async_engine_from_config
 from alembic import context
 from src.infrastructure.database.base import Base
 from src.core.config import settings
-import src.module.identity.models  # noqa
+import src.infrastructure.database.model_registry  # noqa
 
 # this is the Alembic Config object, which provides
 # access to the values within the .ini file in use.
